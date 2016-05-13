@@ -1,3 +1,5 @@
+# Matrix Market
+
 Of course, Matrix Market Suite works with the Matrix Market format. In this format, elements from a matrix are represented in a coordinate way inside a file. For example:
 
     %%MatrixMarket matrix coordinate real general
@@ -17,3 +19,5 @@ In the case of symmetric matrices, only the lower diagonal information is provid
     2 1 0.002673
     2 2 0.001807
 
+# Row Per Line
+In some occasions, it could be helpful to have a whole matrix row into one file line.
