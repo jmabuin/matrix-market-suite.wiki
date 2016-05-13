@@ -20,4 +20,12 @@ In the case of symmetric matrices, only the lower diagonal information is provid
     2 2 0.001807
 
 # Row Per Line
-In some occasions, it could be helpful to have a whole matrix row into one file line.
+In some occasions, it could be helpful to have a whole matrix row into one file line. This is hat we called the *Row Per Line* format. An example:
+
+    %%MatrixMarket matrix array real general
+    3 3 9
+    0:0.00036023,0.00049013,0.00912709,
+    1:0.00407382,0.00444087,0.00081668,
+    2:0.00823754,0.00648432,0.00820607,
+
+As in the Matrix Market format, a header with the type of matrix is used. Also, in the second line the matrix dimensions appear. From here, each line is a matrix row. The first item is the row number. This row number is separated from the row values by a ":" character. After this character the values are stored. The row values are separated by a "," character.
